@@ -1,0 +1,20 @@
+{
+    "name": "dell/du_an_1",
+    "autoload": {
+        "psr-4": {
+            "MVC\\": "src/"
+        },
+        "files": [
+            "env.php"
+        ]
+    },
+    "authors": [
+        {
+            "name": "hungdao",
+            "email": "aphong213@gmail.com"
+        }
+    ],
+    "require": {
+        "phroute/phroute": "^2.2"
+    }
+}
